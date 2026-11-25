@@ -1,0 +1,3 @@
+has_pilot,n_total,n_time_logged,mean_min,sd_min,median_min,iqr_min
+FALSE,101,95,2.4964912280701754,1.6338939093329565,2,1.5
+TRUE,84,69,13.172705314009661,9.500569285924625,10,8

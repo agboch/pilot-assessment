@@ -1,0 +1,5 @@
+prestige_openness_grid,total_articles,pilot_reports,prevalence,ci_lower_num,ci_upper_num,percentage,ci_lower,ci_upper,ci_95
+High Prestige & High Openness,81,45,0.5555555555555556,0.44727573776431023,0.6588044749654215,55.6%,44.7%,65.9%,"[44.7%, 65.9%]"
+High Prestige & Moderate/Low Openness,63,18,0.2857142857142857,0.18903191986400805,0.4070271656740712,28.6%,18.9%,40.7%,"[18.9%, 40.7%]"
+Unknown / NA,11,2,0.18181818181818182,0.051367689746085125,0.47698056196084415,18.2%,5.1%,47.7%,"[5.1%, 47.7%]"
+Moderate Prestige & Moderate/Low Openness,7,0,0,0,0.3543304350666873,0.0%,0.0%,35.4%,"[0.0%, 35.4%]"

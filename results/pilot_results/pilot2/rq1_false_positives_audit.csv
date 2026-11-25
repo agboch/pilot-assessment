@@ -1,0 +1,56 @@
+false_positive_reason_raw,count,percentage
+NA,33,32.7%
+"Refering to previous studies (e.g. ""a small pilot study yielded similar findings in children with ASD (Chong et al., 2021).""",7,6.9%
+"Keyword(s) in the references (e.g. ""J. Wild, A. Hackmann, D.M. Clark. Rescripting early memories linked to negative images in social phobia: A pilot study."");Refering to previous studies (e.g. ""a small pilot study yielded similar findings in children with ASD (Chong et al., 2021).""",4,4.0%
+"Other context (e.g. ""When they run on automatic pilot..."")",4,4.0%
+"Aviation context (e.g. ""The pilots interviewed at the airport..."")",3,3.0%
+"""Following the training, a two-day pilot survey was carried out in rural villages to instruct them on effective data collection methods from villagers.""",1,1.0%
+"""Pilot analyses demonstrated negligible changes in parameter estimates after 10 iterations.""",1,1.0%
+"""The authors mention that the study was ""piloted"" with two supervisors from a therapy teaching program, but only to ensure that the questions were accessible and understandable. Therefore, this can hardly be considered a pilot study.",1,1.0%
+"""The list of topics was not pilot-tested but was based on...""",1,1.0%
+"""preliminary"" as partial starting point",1,1.0%
+"""study 1"" is referred to as a ""preliminary study"" twice but otherwise treated as a main study",1,1.0%
+Abstract only (and 'pilot’ is from a different abstract on same page),1,1.0%
+"Abstract were extracted in full text with other studies with other studies mentioning the word ""pilot""",1,1.0%
+An abstract of a different paper: Identification of Cognitive Impairment in Cardiovascular Rehabilitation: A Pilot Cross-Sectional Study,1,1.0%
+Authors only allow to guess that they might have done a pilot study.,1,1.0%
+"Discussion referred to mentoring programs still in their pilot stage (""Especially for new mentoring programs that are still in the pilot stage or programs that have a smaller number of participants due to the program nature (e.g., mentoring program for ethnic minority youths in a specific context, highly selective talent mentoring program), it may not always be possible to implement randomized controlled trial designs.""; p.3075)",1,1.0%
+"In Discussion: Third, the GB procedure likely yields overestimated standard errors, which is not desirable for exploratory studies such as preliminary clinical trials or pilot educational programs, as it is more likely to produce non-significant results.",1,1.0%
+"In order to encourage maximum engagement with the task for infants, informed by pilot testing (N = 4), a maximally saturated stimulus was presented on 3 out of every 10 trials.",1,1.0%
+"In this article, we refer to analyses conducted with the 2017 data as “pilot” or “preliminary” because they are not part of the Registered Report.",1,1.0%
+"Keyword(s) in the references (e.g. ""J. Wild, A. Hackmann, D.M. Clark. Rescripting early memories linked to negative images in social phobia: A pilot study."")",1,1.0%
+"Keyword(s) in the references (e.g. ""J. Wild, A. Hackmann, D.M. Clark. Rescripting early memories linked to negative images in social phobia: A pilot study."");""Surveys were pretested and piloted prior to both baseline and endline data collection, demonstrating high validity and understanding.""",1,1.0%
+"Keyword(s) in the references (e.g. ""J. Wild, A. Hackmann, D.M. Clark. Rescripting early memories linked to negative images in social phobia: A pilot study."");""preliminary"" reflects the authors' methodological caution (e.g., non-randomized design, small sample sizes, and absence of a control group and follow-up)",1,1.0%
+"Keyword(s) in the references (e.g. ""J. Wild, A. Hackmann, D.M. Clark. Rescripting early memories linked to negative images in social phobia: A pilot study."");Other context (e.g. ""When they run on automatic pilot..."")",1,1.0%
+"Keyword(s) in the references (e.g. ""J. Wild, A. Hackmann, D.M. Clark. Rescripting early memories linked to negative images in social phobia: A pilot study."");Other context (e.g. ""When they run on automatic pilot..."");All therapists were trained in either DBTPTSD or CPT in a 4 day workshop for each treatment, and 60% completed a pilot case of either DBT-PTSD or CPT preceding the trial.",1,1.0%
+"Keyword(s) in the references (e.g. ""J. Wild, A. Hackmann, D.M. Clark. Rescripting early memories linked to negative images in social phobia: A pilot study."");Other context (e.g. ""When they run on automatic pilot..."");Performance data can be used in model testing and sensor data from pilot trials will assist in evaluating the efficacy of the companion.",1,1.0%
+"Keyword(s) in the references (e.g. ""J. Wild, A. Hackmann, D.M. Clark. Rescripting early memories linked to negative images in social phobia: A pilot study."");these preventive interventions with the strongest evidence are the result of countless hours of planning, piloting, and testing",1,1.0%
+"Models were designed using constructs such as symmetry and the number of unique assembly procedures and have been used successfully with the required age range (Nath & Szücs, 2014; Richardson et al., 2014), and in our own piloting.",1,1.0%
+No keyword found,1,1.0%
+None of the keyword was present,1,1.0%
+"One sentence on p. 1170 refers to pilot data: ""Because it is not possible to make universal recommendations for the amount of individual-level data and sample size that would be appropriate to all experimental designs, Nee (2019) suggested that researchers examine these factors in their own pilot data and estimate the optimal amount of data and sample size from those data. The current findings provide support for the application of ICCs and the Spearman-Brown prophecy formula to the group-averaged neural RDM at intermediate points in data collection in order to estimate the potential gains in reliability to be expected by increasing sample size given the obtained level of interindividual consistency"".",1,1.0%
+"One sentence on page 529 contains the word pilot: ""One explanation for this discrepancy is that our questionnaire is the first to have items specifically developed for a German sample based on a pilot study.""",1,1.0%
+"Other context (e.g. ""When they run on automatic pilot..."");Limitation and future directions.",1,1.0%
+"Other context (e.g. ""When they run on automatic pilot..."");‘Just carrying on’ explains how staff went into an auto-pilot mode focusing on work tasks instead of their emotions.",1,1.0%
+"Part of the study is a pilot evaluation of a therapeutic treatment's efficacy. This study is therefore, in itself, partially a pilot study, but it is not presented as a full-scale pilot study.",1,1.0%
+"Piloth’ (an author’s surname) and the terms ‘preliminary’ and ‘feasibility’ (searched as single words, not combined with ‘study’) appear in the abstract to describe the study: we will conduct a large-scale feasibility and preliminary efficacy test.”",1,1.0%
+"Refering to previous studies (e.g. ""a small pilot study yielded similar findings in children with ASD (Chong et al., 2021)."";The authors mentioned the material for the study is generated from pevious pilot studies with no citation.",1,1.0%
+See previous,1,1.0%
+"The authors mentioned that the study was supported by a pilot project grants in the ""Acknowledgments"" section.",1,1.0%
+"The authors refer to 'pretests' extensively, primarily to validate their materials, but they do not mention a pilot study per se. Since there is some ambiguity, I prefer not to consider it a mention of a pilot study.",1,1.0%
+"The keyword ""pilot"" does not appear within the article itself. It appears in a separate, adjacent conference abstract by Madhusudanan et al. (doi: 10.1192/bjo.2023.297) that is printed on the same PDF pages. In that neighboring abstract, the phrase used is ""pilot lecture,"" referring to an initial/trial educational session (a virtual education program on high-risk psychotropic medication)",1,1.0%
+The paper refer to a prior pilot study they done for stimuli selection without any info related to the study itself.,1,1.0%
+The title referencing a feasibility study with no access to the full articcle,1,1.0%
+"The whole article is a pilot study report (as per title) and is an abstract only, not a full paper",1,1.0%
+They said 5 pilot interviews  and so it might be pilot studies but it does not explain much beyond pilot interviews,1,1.0%
+This paper is a preprint,1,1.0%
+This study was a qualitative study about healthcare providers who were administering a feasibility study,1,1.0%
+"To comply with ethics requirements, we minimized deception and informed all military trainees that the Canadian Armed Forces was looking to improve the accuracy of their personality test by piloting different sets of test  instructions.",1,1.0%
+"We chose to use a moderately liberal  q-value of 0.1 due to the preliminary nature of this pilot study. Effect  sizes were calculated by r = z/√N where r represents effect size, z  represents the Wilcoxon signed-rank test ‘z’ statistic and N represents the total number of paired comparisons",1,1.0%
+"We conducted a pilot study in Turkey with approximately 40 participants to check the clarity and validity of the scenarios. While we observed various levels of agreement with the meanings of the constructs, broadly, the scenarios were considered understandable and realistic.",1,1.0%
+a thank-you note in the “Acknowledgments” section,1,1.0%
+"it was a conference abstract, the next study on the same page was pilot study",1,1.0%
+n/a (see 1.3),1,1.0%
+n/a see 1.3,1,1.0%
+no keyword found,1,1.0%
+"this is an abstract booklet and the words ""pilot"" are stemming from another study abstract that is on the same page",1,1.0%

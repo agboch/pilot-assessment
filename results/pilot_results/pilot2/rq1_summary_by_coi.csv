@@ -1,0 +1,4 @@
+coi_category,total_articles,pilot_reports,prevalence,ci_lower_num,ci_upper_num,percentage,ci_lower,ci_upper,ci_95
+conflict declared,10,5,0.5,0.23659309051256402,0.763406909487436,50.0%,23.7%,76.3%,"[23.7%, 76.3%]"
+no conflict declared,127,62,0.4881889763779528,0.40288566566108885,0.5741858220230158,48.8%,40.3%,57.4%,"[40.3%, 57.4%]"
+no statement,48,17,0.3541666666666667,0.23433644125604858,0.49560942989656903,35.4%,23.4%,49.6%,"[23.4%, 49.6%]"
